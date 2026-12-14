@@ -1,14 +1,18 @@
 # Jamie Wright
 
-**Professional nerd.**
+**Professional nerd. · Founder of Tatsu. · Staff Engineer at Frame Payments**
+
+## Now
 
 ## Currently building
 
-## Selected open source
+## Open source
 
 ## Writing
 
 ## Podcast
+
+**[The Standup](https://standup.fm)** - discussions around our journey of building software with @keiththomps
 
 ## Reach out
 
