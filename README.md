@@ -6,7 +6,7 @@
 
 ## :man_technologist: Currently building
 
-## :man_mage: Open source
+## :mage_man: Open source
 
 ## :writing_hand: Writing
 
