@@ -62,7 +62,7 @@ Previous events:
 * 2023-10 · All Things Open · Raleigh, NC, USA · [Introducing Juvet: Building Chatbots with Elixir](https://speakerdeck.com/jwright/introducing-juvet-building-bots-in-elixir)
 * 2023-05 · NDC · Oslo, Norway · [Building a Realtime Websocket API in Phoenix](https://speakerdeck.com/jwright/building-a-websocket-api)
 * 2022-11 · TechBash · Pocono, PA, USA · Gotcha Where I Want Cha: Building a React Native App with a GraphQL API
-* 2022-08 · ElixirConf · Aurora, CO, USA · :television: · [Introducing Juvet: Building Chatbots with Elixir](https://www.youtube.com/watch?v=FyRLeAggi6o)
+* 2022-08 · ElixirConf · Aurora, CO, USA · :tv: · [Introducing Juvet: Building Chatbots with Elixir](https://www.youtube.com/watch?v=FyRLeAggi6o)
 * 2022-08 · KCDC · Kansas City, MO, USA · [Elixir + Chatbots: A match made in a pancea](https://speakerdeck.com/jwright/kcdc2022)
 * 2022-08 · Beer City Code · Grand Rapids, MI, USA · [Build Your Chatbots Like Rails Apps](https://speakerdeck.com/jwright/bcc2022)
 * \+ 10 more years...
