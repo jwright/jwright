@@ -4,7 +4,26 @@
 
 ## :timer_clock: Now
 
+:wave: Hello! I am a software engineer, entrepreneur, open source contributor, and professional nerd from the sprawling metropolis of Toledo, Ohio.
+
+I am currently building everything using Elixir, Ruby, or JavaScript and I beginning to tinker with Rust.
+
+I am currently a Staff Engineer at [Frame](https://framepayments.com) where I am building banking infrastructure for those entrepreneurs who are underserved. I am currently implementing wallet infrastructure with a double-entry Ledger.
+
+I am the founder of [Tatsu](https://tatsu.io), a project management tool built right within Slack. On this project, I am working on retiring an old legacy Ruby codebase and improving it in Elixir along the way. Additionally I am evolving Tatsu to support tasks from external systems.
+
+I built and continue to work on [Mixtape](https://tape.mx), an app for Spotify and Apple Music that helps you remember *when* you discovered a song. It stamps timecapsuled playlists for you to enjoy later based on your liked songs for that month.
+
+I used to hand-craft the software from scratch but now, like most of the industry, I use AI coding agents (currently Claude Code) since they can type 1M words per minute.
+
 ## :man_technologist: Currently building
+
+These are the projects I am currently working on a daily cadence:
+
+* [Tatsu](https://tatsu.io) · Project management built right within Slack.
+* [Mixtape](https://tape.mx) · Remember *when* you discovered a song with timecapsuled playlists.
+
+All projects that I am working and have worked on can be found on [bf.lol/projects](https://bf.lol/projects).
 
 ## :mage_man: Open source
 
@@ -37,11 +56,11 @@ Upcoming events:
 
 Previous events:
 
-* 2026/11 · ExMex · [A Love Letter to the Web Form](https://sessionize.com/s/jwright/a-love-letter-to-the-web-form/180870)
+* 2026-11 · ExMex · Austin, TX, USA · [A Love Letter to the Web Form](https://sessionize.com/s/jwright/a-love-letter-to-the-web-form/180870)
 
 ## :studio_microphone: Podcast
 
-**[The Standup](https://podcasts.apple.com/us/podcast/the-standup/id1193304664)** - discussions around our journey of building software with @keiththomps
+**[The Standup](https://podcasts.apple.com/us/podcast/the-standup/id1193304664)** - discussions around our journey of building software with [@keiththomps](@keiththomps)
 
 ## :heart_hands: Reach out
 
