@@ -2,19 +2,19 @@
 
 **Professional nerd. · Founder of Tatsu. · Staff Engineer at Frame Payments**
 
-## Now
+## :timer_clock: Now
 
-## Currently building
+## :man_technologist: Currently building
 
-## Open source
+## :man_mage: Open source
 
-## Writing
+## :writing_hand: Writing
 
-## Podcast
+## :studio_microphone: Podcast
 
 **[The Standup](https://standup.fm)** - discussions around our journey of building software with @keiththomps
 
-## Reach out
+## :heart_hands: Reach out
 
 ---
 
