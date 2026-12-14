@@ -57,6 +57,15 @@ Upcoming events:
 Previous events:
 
 * 2026-11 · ExMex · Austin, TX, USA · [A Love Letter to the Web Form](https://sessionize.com/s/jwright/a-love-letter-to-the-web-form/180870)
+* 2024-06 · KCDC · Kansas City, MO, USA · [All Your Chat Belongs to Ex: Building Bots in Elixir](https://speakerdeck.com/jwright/kcdc2023)
+* 2024-01 · THAT · Round Rock, TX, USA · [Introducing Juvet: Building Chatbots with Elixir](https://speakerdeck.com/jwright/introducing-juvet-building-bots-in-elixir)
+* 2023-10 · All Things Open · Raleigh, NC, USA · [Introducing Juvet: Building Chatbots with Elixir](https://speakerdeck.com/jwright/introducing-juvet-building-bots-in-elixir)
+* 2023-05 · NDC · Oslo, Norway · [Building a Realtime Websocket API in Phoenix](https://speakerdeck.com/jwright/building-a-websocket-api)
+* 2022-11 · TechBash · Pocono, PA, USA · Gotcha Where I Want Cha: Building a React Native App with a GraphQL API
+* 2022-08 · ElixirConf · Aurora, CO, USA · :television: · [Introducing Juvet: Building Chatbots with Elixir](https://www.youtube.com/watch?v=FyRLeAggi6o)
+* 2022-08 · KCDC · Kansas City, MO, USA · [Elixir + Chatbots: A match made in a pancea](https://speakerdeck.com/jwright/kcdc2022)
+* 2022-08 · Beer City Code · Grand Rapids, MI, USA · [Build Your Chatbots Like Rails Apps](https://speakerdeck.com/jwright/bcc2022)
+* \+ 10 more years...
 
 ## :studio_microphone: Podcast
 
@@ -69,6 +78,7 @@ Previous events:
 * `Bluesky` · [@bf.lol](https://bsky.app/profile/bf.lol)
 * `Instagram` · [@jwright419](https://instagram.com/jwright419)
 * `LinkedIn` · [@brilliantfantastic](https://linkedin.com/in/brilliantfantastic)
+* `Speakerdeck` · [@jwright](https://speakerdeck.com/jwright)
 * `Email` · [jamie@bf.lol](mailto:jamie@bf.lol)
 
 ---
